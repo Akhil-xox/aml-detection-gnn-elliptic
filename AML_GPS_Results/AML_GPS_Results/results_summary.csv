@@ -1,0 +1,5 @@
+Model,F1,AUC-ROC,Threshold
+GCN (Baseline),0.1385,0.5765,0.53
+GraphSAGE (Hetero),0.4267,0.7781,0.83
+GATv2 (Hetero),0.3234,0.7891,0.78
+Graph GPS (Ours),0.502,0.8444,0.8
